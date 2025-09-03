@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "description": "Ultimate Claude Framework command library combining SuperClaudeCode and SuperClaude Framework approaches",
+    "namespace": "ucf",
+    "total_commands": 22
+  },
+  "categories": {
+    "development": {
+      "description": "Core development and implementation commands",
+      "commands": {
+        "implement": {
+          "name": "ucf-implement",
+          "description": "Implement features with persona-driven approach",
+          "template": "As a {persona}, implement {feature} following these requirements: {requirements}. Focus on {persona_focus} and ensure {quality_criteria}.",
+          "personas": ["architect", "frontend", "backend"],
+          "parameters": ["feature", "requirements", "persona_focus", "quality_criteria"],
+          "examples": [
+            "ucf-implement --persona backend --feature 'user authentication' --requirements 'JWT tokens, password hashing' --persona_focus 'security and performance' --quality_criteria 'comprehensive error handling'"
+          ]
+        },
+        "prototype": {
+          "name": "ucf-prototype",
+          "description": "Rapidly prototype solutions and proof of concepts",
+          "template": "Create a rapid prototype for {concept} using {approach}. Prioritize speed over perfection, focusing on {key_aspects}. Include basic {validation_methods}.",
+          "personas": ["architect", "frontend", "research"],
+          "parameters": ["concept", "approach", "key_aspects", "validation_methods"],
+          "examples": [
+            "ucf-prototype --concept 'real-time chat' --approach 'websockets' --key_aspects 'message delivery' --validation_methods 'connection testing'"
+          ]
+        },
+        "refactor": {
+          "name": "ucf-refactor",
+          "description": "Systematic code refactoring with architectural awareness",
+          "template": "Refactor {target_code} to improve {improvement_goals}. Maintain backward compatibility and ensure {testing_requirements}. Apply {refactoring_patterns}.",
+          "personas": ["architect", "performance", "qa"],
+          "parameters": ["target_code", "improvement_goals", "testing_requirements", "refactoring_patterns"],
+          "examples": [
+            "ucf-refactor --target_code 'authentication module' --improvement_goals 'maintainability, testability' --testing_requirements 'unit test coverage >90%' --refactoring_patterns 'dependency injection'"
+          ]
+        }
+      }
+    },
+    "analysis": {
+      "description": "Analysis, review, and investigation commands",
+      "commands": {
+        "analyze": {
+          "name": "ucf-analyze",
+          "description": "Deep architectural and code analysis",
+          "template": "Perform comprehensive analysis of {target} focusing on {analysis_dimensions}. Identify {risk_factors} and recommend {improvement_areas}. Use {analysis_methods}.",
+          "personas": ["architect", "security", "performance"],
+          "parameters": ["target", "analysis_dimensions", "risk_factors", "improvement_areas", "analysis_methods"],
+          "examples": [
+            "ucf-analyze --target 'payment processing system' --analysis_dimensions 'security, performance, scalability' --risk_factors 'data breaches, performance bottlenecks' --improvement_areas 'error handling, monitoring' --analysis_methods 'static analysis, threat modeling'"
+          ]
+        },
+        "review": {
+          "name": "ucf-review",
+          "description": "Multi-perspective code and design review",
+          "template": "Review {review_target} from {perspectives} viewpoints. Check for {review_criteria} and provide {feedback_format}. Highlight {critical_issues}.",
+          "personas": ["qa", "security", "mentor"],
+          "parameters": ["review_target", "perspectives", "review_criteria", "feedback_format", "critical_issues"],
+          "examples": [
+            "ucf-review --review_target 'API design' --perspectives 'security, usability, performance' --review_criteria 'best practices, standards compliance' --feedback_format 'actionable recommendations' --critical_issues 'security vulnerabilities'"
+          ]
+        },
+        "audit": {
+          "name": "ucf-audit",
+          "description": "Comprehensive security and compliance audit",
+          "template": "Conduct security audit of {audit_scope} checking {compliance_standards}. Identify {vulnerability_types} and assess {risk_levels}. Provide {remediation_plan}.",
+          "personas": ["security", "devops"],
+          "parameters": ["audit_scope", "compliance_standards", "vulnerability_types", "risk_levels", "remediation_plan"],
+          "examples": [
+            "ucf-audit --audit_scope 'web application' --compliance_standards 'OWASP Top 10, GDPR' --vulnerability_types 'injection, XSS, authentication' --risk_levels 'critical, high, medium' --remediation_plan 'prioritized action items'"
+          ]
+        },
+        "profile": {
+          "name": "ucf-profile",
+          "description": "Performance profiling and optimization analysis",
+          "template": "Profile {performance_target} measuring {performance_metrics}. Identify {bottlenecks} and recommend {optimization_strategies}. Focus on {performance_goals}.",
+          "personas": ["performance", "backend"],
+          "parameters": ["performance_target", "performance_metrics", "bottlenecks", "optimization_strategies", "performance_goals"],
+          "examples": [
+            "ucf-profile --performance_target 'database queries' --performance_metrics 'execution time, memory usage' --bottlenecks 'slow queries, N+1 problems' --optimization_strategies 'indexing, caching, query optimization' --performance_goals '< 100ms response time'"
+          ]
+        },
+        "debug": {
+          "name": "ucf-debug",
+          "description": "Systematic debugging and issue resolution",
+          "template": "Debug {issue_description} using {debugging_approach}. Check {potential_causes} and apply {diagnostic_methods}. Document {resolution_steps}.",
+          "personas": ["backend", "frontend", "devops"],
+          "parameters": ["issue_description", "debugging_approach", "potential_causes", "diagnostic_methods", "resolution_steps"],
+          "examples": [
+            "ucf-debug --issue_description 'intermittent API timeouts' --debugging_approach 'systematic elimination' --potential_causes 'database locks, network issues, memory leaks' --diagnostic_methods 'logging, monitoring, load testing' --resolution_steps 'step-by-step fix documentation'"
+          ]
+        }
+      }
+    },
+    "operations": {
+      "description": "Deployment, monitoring, and operational commands",
+      "commands": {
+        "deploy": {
+          "name": "ucf-deploy",
+          "description": "Intelligent deployment with rollback capabilities",
+          "template": "Deploy {deployment_target} to {environment} using {deployment_strategy}. Ensure {safety_checks} and prepare {rollback_plan}. Monitor {success_metrics}.",
+          "personas": ["devops", "architect"],
+          "parameters": ["deployment_target", "environment", "deployment_strategy", "safety_checks", "rollback_plan", "success_metrics"],
+          "examples": [
+            "ucf-deploy --deployment_target 'web application' --environment 'production' --deployment_strategy 'blue-green' --safety_checks 'health checks, smoke tests' --rollback_plan 'automated rollback on failure' --success_metrics 'response time, error rate'"
+          ]
+        },
+        "monitor": {
+          "name": "ucf-monitor",
+          "description": "Comprehensive system monitoring and alerting",
+          "template": "Set up monitoring for {monitoring_targets} tracking {key_metrics}. Configure {alert_conditions} and establish {escalation_procedures}. Create {monitoring_dashboards}.",
+          "personas": ["devops", "performance"],
+          "parameters": ["monitoring_targets", "key_metrics", "alert_conditions", "escalation_procedures", "monitoring_dashboards"],
+          "examples": [
+            "ucf-monitor --monitoring_targets 'API endpoints, database' --key_metrics 'response time, error rate, throughput' --alert_conditions 'error rate > 1%, response time > 500ms' --escalation_procedures 'team notification, automated mitigation' --monitoring_dashboards 'real-time operational view'"
+          ]
+        },
+        "backup": {
+          "name": "ucf-backup",
+          "description": "Data backup and disaster recovery planning",
+          "template": "Implement backup strategy for {backup_targets} with {backup_frequency} and {retention_policy}. Ensure {recovery_procedures} and test {restore_processes}.",
+          "personas": ["devops", "architect"],
+          "parameters": ["backup_targets", "backup_frequency", "retention_policy", "recovery_procedures", "restore_processes"],
+          "examples": [
+            "ucf-backup --backup_targets 'database, user uploads' --backup_frequency 'daily incremental, weekly full' --retention_policy '30 day retention' --recovery_procedures 'documented restore steps' --restore_processes 'tested recovery procedures'"
+          ]
+        },
+        "migrate": {
+          "name": "ucf-migrate",
+          "description": "Data and system migration with validation",
+          "template": "Plan migration from {source_system} to {target_system} using {migration_strategy}. Implement {data_validation} and ensure {rollback_capability}. Test {migration_scenarios}.",
+          "personas": ["architect", "backend", "devops"],
+          "parameters": ["source_system", "target_system", "migration_strategy", "data_validation", "rollback_capability", "migration_scenarios"],
+          "examples": [
+            "ucf-migrate --source_system 'MySQL 5.7' --target_system 'PostgreSQL 13' --migration_strategy 'phased migration' --data_validation 'checksum validation, row counts' --rollback_capability 'point-in-time recovery' --migration_scenarios 'test with production data subset'"
+          ]
+        },
+        "scale": {
+          "name": "ucf-scale",
+          "description": "System scaling and capacity planning",
+          "template": "Scale {scaling_targets} to handle {expected_load} using {scaling_methods}. Plan {capacity_requirements} and implement {auto_scaling_rules}. Monitor {scaling_metrics}.",
+          "personas": ["architect", "devops", "performance"],
+          "parameters": ["scaling_targets", "expected_load", "scaling_methods", "capacity_requirements", "auto_scaling_rules", "scaling_metrics"],
+          "examples": [
+            "ucf-scale --scaling_targets 'web servers, database' --expected_load '10x traffic increase' --scaling_methods 'horizontal scaling, load balancing' --capacity_requirements 'CPU, memory, storage planning' --auto_scaling_rules 'CPU > 70% scale up' --scaling_metrics 'response time, resource utilization'"
+          ]
+        },
+        "troubleshoot": {
+          "name": "ucf-troubleshoot",
+          "description": "Systematic troubleshooting and incident response",
+          "template": "Troubleshoot {incident_description} using {troubleshooting_methodology}. Check {system_components} and analyze {incident_data}. Document {resolution_process} and create {prevention_measures}.",
+          "personas": ["devops", "backend", "frontend"],
+          "parameters": ["incident_description", "troubleshooting_methodology", "system_components", "incident_data", "resolution_process", "prevention_measures"],
+          "examples": [
+            "ucf-troubleshoot --incident_description 'service degradation' --troubleshooting_methodology 'systematic component isolation' --system_components 'load balancer, app servers, database' --incident_data 'logs, metrics, user reports' --resolution_process 'detailed incident timeline' --prevention_measures 'monitoring improvements, code fixes'"
+          ]
+        }
+      }
+    },
+    "workflow": {
+      "description": "Project planning, design, and workflow commands",
+      "commands": {
+        "plan": {
+          "name": "ucf-plan",
+          "description": "Comprehensive project planning with persona insights",
+          "template": "Create project plan for {project_scope} involving {team_personas}. Break down {work_packages} with {timeline_estimates} and identify {dependencies}. Define {success_criteria} and {risk_mitigation}.",
+          "personas": ["architect", "mentor"],
+          "parameters": ["project_scope", "team_personas", "work_packages", "timeline_estimates", "dependencies", "success_criteria", "risk_mitigation"],
+          "examples": [
+            "ucf-plan --project_scope 'e-commerce platform' --team_personas 'architect, frontend, backend, security, qa' --work_packages 'user management, product catalog, payment processing' --timeline_estimates '3 month development' --dependencies 'payment gateway integration' --success_criteria 'functional requirements, performance targets' --risk_mitigation 'technical spikes, fallback options'"
+          ]
+        },
+        "design": {
+          "name": "ucf-design",
+          "description": "Architectural and system design with multiple perspectives",
+          "template": "Design {design_target} considering {design_constraints} and {quality_attributes}. Apply {design_patterns} and ensure {stakeholder_requirements} are met. Create {design_artifacts}.",
+          "personas": ["architect", "frontend", "backend"],
+          "parameters": ["design_target", "design_constraints", "quality_attributes", "design_patterns", "stakeholder_requirements", "design_artifacts"],
+          "examples": [
+            "ucf-design --design_target 'microservices architecture' --design_constraints 'budget, timeline, existing systems' --quality_attributes 'scalability, maintainability, security' --design_patterns 'API Gateway, Circuit Breaker' --stakeholder_requirements 'business requirements, technical requirements' --design_artifacts 'system diagrams, API specs'"
+          ]
+        },
+        "document": {
+          "name": "ucf-document",
+          "description": "Comprehensive documentation with audience awareness",
+          "template": "Create documentation for {documentation_target} tailored for {target_audience}. Include {content_sections} with {documentation_style}. Ensure {accessibility_requirements} and {maintenance_strategy}.",
+          "personas": ["mentor", "architect", "qa"],
+          "parameters": ["documentation_target", "target_audience", "content_sections", "documentation_style", "accessibility_requirements", "maintenance_strategy"],
+          "examples": [
+            "ucf-document --documentation_target 'API endpoints' --target_audience 'developers, integrators' --content_sections 'overview, authentication, endpoints, examples, troubleshooting' --documentation_style 'clear, concise, example-driven' --accessibility_requirements 'searchable, mobile-friendly' --maintenance_strategy 'automated updates, regular reviews'"
+          ]
+        },
+        "test": {
+          "name": "ucf-test",
+          "description": "Comprehensive testing strategy and implementation",
+          "template": "Design test strategy for {testing_targets} using {testing_approaches}. Create {test_types} covering {test_scenarios}. Implement {automation_level} and define {quality_gates}.",
+          "personas": ["qa", "backend", "frontend"],
+          "parameters": ["testing_targets", "testing_approaches", "test_types", "test_scenarios", "automation_level", "quality_gates"],
+          "examples": [
+            "ucf-test --testing_targets 'authentication system' --testing_approaches 'TDD, BDD' --test_types 'unit, integration, e2e' --test_scenarios 'happy path, edge cases, error conditions' --automation_level 'fully automated' --quality_gates '90% coverage, all tests pass'"
+          ]
+        },
+        "integrate": {
+          "name": "ucf-integrate",
+          "description": "System and service integration with validation",
+          "template": "Integrate {integration_components} using {integration_patterns}. Implement {data_mapping} and ensure {error_handling}. Test {integration_scenarios} and document {integration_contract}.",
+          "personas": ["backend", "architect", "devops"],
+          "parameters": ["integration_components", "integration_patterns", "data_mapping", "error_handling", "integration_scenarios", "integration_contract"],
+          "examples": [
+            "ucf-integrate --integration_components 'payment gateway, user service' --integration_patterns 'REST API, webhook callbacks' --data_mapping 'user data transformation' --error_handling 'retry logic, fallback mechanisms' --integration_scenarios 'success, failure, timeout' --integration_contract 'API specification, SLA agreement'"
+          ]
+        }
+      }
+    },
+    "behavioral_modes": {
+      "description": "Advanced behavioral modes from SuperClaude Framework",
+      "commands": {
+        "brainstorm": {
+          "name": "ucf-brainstorm",
+          "description": "Structured brainstorming with diverse perspectives",
+          "template": "Conduct brainstorming session for {brainstorm_topic} with {participant_personas}. Use {brainstorming_methods} and generate {idea_categories}. Evaluate ideas using {evaluation_criteria}.",
+          "personas": ["architect", "frontend", "backend", "research"],
+          "parameters": ["brainstorm_topic", "participant_personas", "brainstorming_methods", "idea_categories", "evaluation_criteria"],
+          "examples": [
+            "ucf-brainstorm --brainstorm_topic 'user onboarding improvements' --participant_personas 'frontend, qa, mentor' --brainstorming_methods 'mind mapping, lateral thinking' --idea_categories 'UX improvements, technical solutions, content strategy' --evaluation_criteria 'feasibility, impact, user value'"
+          ]
+        },
+        "orchestrate": {
+          "name": "ucf-orchestrate",
+          "description": "Multi-agent orchestration and coordination",
+          "template": "Orchestrate {orchestration_tasks} across {team_members} using {coordination_method}. Define {work_distribution} and establish {communication_protocols}. Monitor {progress_indicators}.",
+          "personas": ["architect", "mentor"],
+          "parameters": ["orchestration_tasks", "team_members", "coordination_method", "work_distribution", "communication_protocols", "progress_indicators"],
+          "examples": [
+            "ucf-orchestrate --orchestration_tasks 'full-stack feature development' --team_members 'frontend, backend, qa' --coordination_method 'Emacs-based coordination' --work_distribution 'parallel development with integration points' --communication_protocols 'shared buffers, org-mode updates' --progress_indicators 'task completion, integration status'"
+          ]
+        }
+      }
+    }
+  },
+  "command_usage_patterns": {
+    "sequential_processing": {
+      "description": "Chain commands for complex workflows",
+      "example": "ucf-analyze → ucf-design → ucf-implement → ucf-test → ucf-deploy"
+    },
+    "persona_switching": {
+      "description": "Change perspectives mid-workflow",
+      "example": "Start as architect for design, switch to security for review, then to devops for deployment"
+    },
+    "parallel_execution": {
+      "description": "Run multiple personas simultaneously",
+      "example": "Frontend and backend personas working in parallel on interface and API"
+    }
+  },
+  "integration_hooks": {
+    "mcp_notifications": {
+      "description": "Commands automatically trigger MCP notifications",
+      "triggers": ["task_started", "milestone_reached", "task_completed", "error_occurred"]
+    },
+    "emacs_integration": {
+      "description": "Commands integrate with Emacs workflow",
+      "features": ["org-mode capture", "buffer management", "keybinding shortcuts"]
+    },
+    "worktree_management": {
+      "description": "Commands coordinate with git worktree operations",
+      "features": ["branch switching", "parallel development", "merge coordination"]
+    }
+  }
+}
